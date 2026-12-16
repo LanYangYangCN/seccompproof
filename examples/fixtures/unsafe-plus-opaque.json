@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "default": {
+    "defaultAction": "allow"
+  },
+  "arch": {
+    "compatArch": "opaque"
+  }
+}

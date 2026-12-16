@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc106-x32-uncovered",
+  "default": {
+    "defaultAction": "allow"
+  },
+  "arch": {
+    "compatArch": "no-x32"
+  }
+}

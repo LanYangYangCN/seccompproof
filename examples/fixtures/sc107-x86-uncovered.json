@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc107-x86-uncovered",
+  "default": {
+    "defaultAction": "allow"
+  },
+  "arch": {
+    "compatArch": "native-only"
+  }
+}

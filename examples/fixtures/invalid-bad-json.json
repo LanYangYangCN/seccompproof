@@ -1,0 +1,4 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "bad-json",
+  "default": { "defaultAction": "errno" 

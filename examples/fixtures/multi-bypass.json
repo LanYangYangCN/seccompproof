@@ -1,0 +1,15 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "multi-bypass",
+  "allowlist": {
+    "highRisk": "allowed",
+    "argFilters": "unfiltered",
+    "ioUring": "allowed"
+  },
+  "ordering": {
+    "explicitDeny": "before-allow"
+  },
+  "binding": {
+    "scope": "opt-in"
+  }
+}

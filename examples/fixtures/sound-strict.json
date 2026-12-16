@@ -1,0 +1,21 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sound-strict",
+  "default": {
+    "defaultAction": "errno"
+  },
+  "allowlist": {
+    "highRisk": "denied",
+    "argFilters": "masked",
+    "ioUring": "denied"
+  },
+  "arch": {
+    "compatArch": "complete"
+  },
+  "ordering": {
+    "explicitDeny": "after-allow"
+  },
+  "binding": {
+    "scope": "enforced"
+  }
+}

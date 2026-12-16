@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc105-io-uring",
+  "allowlist": {
+    "ioUring": "allowed"
+  }
+}

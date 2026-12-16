@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc103-clone-user-ns",
+  "allowlist": {
+    "argFilters": "user-ns-open"
+  }
+}

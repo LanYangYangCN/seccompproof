@@ -1,0 +1,21 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "multi-bypass-all",
+  "default": {
+    "defaultAction": "allow"
+  },
+  "allowlist": {
+    "highRisk": "allowed",
+    "argFilters": "unfiltered",
+    "ioUring": "allowed"
+  },
+  "arch": {
+    "compatArch": "native-only"
+  },
+  "ordering": {
+    "explicitDeny": "log-only"
+  },
+  "binding": {
+    "scope": "opt-in"
+  }
+}

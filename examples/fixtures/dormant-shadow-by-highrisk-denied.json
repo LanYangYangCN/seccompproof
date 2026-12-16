@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "dormant-shadow-by-highrisk-denied",
+  "ordering": {
+    "explicitDeny": "before-allow"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "invalid-opaque-typo",
+  "allowlist": {
+    "highRisk": "opaqe"
+  }
+}

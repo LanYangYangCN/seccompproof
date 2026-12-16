@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc110-opt-in",
+  "binding": {
+    "scope": "opt-in"
+  }
+}

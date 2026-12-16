@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc111-opaque-multi",
+  "default": {
+    "defaultAction": "opaque"
+  },
+  "binding": {
+    "scope": "opaque"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc108-deny-shadowed",
+  "allowlist": {
+    "highRisk": "allowed"
+  },
+  "ordering": {
+    "explicitDeny": "before-allow"
+  }
+}

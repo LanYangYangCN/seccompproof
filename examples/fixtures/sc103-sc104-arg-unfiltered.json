@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc103-sc104-arg-unfiltered",
+  "allowlist": {
+    "argFilters": "unfiltered"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc104-personality-open",
+  "allowlist": {
+    "argFilters": "personality-open"
+  }
+}

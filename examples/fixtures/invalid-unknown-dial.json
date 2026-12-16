@@ -1,0 +1,8 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "invalid-unknown-dial",
+  "allowlist": {
+    "highRisk": "denied",
+    "bogus": "x"
+  }
+}

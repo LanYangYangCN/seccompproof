@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "opaque-deny-with-shadow",
+  "allowlist": {
+    "highRisk": "allowed"
+  },
+  "ordering": {
+    "explicitDeny": "opaque"
+  }
+}

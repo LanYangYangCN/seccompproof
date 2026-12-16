@@ -1,0 +1,10 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "dormant-argfilters-by-blacklist",
+  "default": {
+    "defaultAction": "allow"
+  },
+  "allowlist": {
+    "argFilters": "unfiltered"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "dormant-arch-by-deny",
+  "arch": {
+    "compatArch": "native-only"
+  }
+}

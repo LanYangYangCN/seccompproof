@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc111-opaque-single",
+  "allowlist": {
+    "argFilters": "opaque"
+  }
+}

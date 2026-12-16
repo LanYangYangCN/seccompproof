@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc109-deny-log-only",
+  "ordering": {
+    "explicitDeny": "log-only"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "seccompproof.policy.v1",
+  "name": "sc101-default-allow",
+  "default": {
+    "defaultAction": "allow"
+  }
+}
